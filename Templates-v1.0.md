@@ -3,8 +3,7 @@
 
 ##Templates##
 - Setup (boolean - processing & complete)
-    
--- Builds tables
+    - Builds tables
     
 -- Adds primary user
 
