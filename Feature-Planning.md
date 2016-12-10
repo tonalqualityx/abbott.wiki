@@ -7,5 +7,6 @@ Version 1.0 is super bare bones. Essentially, just enough to get it running for 
 ##V1.1##
 ###Description###
 These changes will be made in the near future to improve overall user experience and functionality
--Add selection list for state & allow users to reduce list to only applicable states
+
+- Add selection list for state & allow users to reduce list to only applicable states
 - Improve UX with AJAX to eliminate page refresh times
