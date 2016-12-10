@@ -3,13 +3,20 @@
 
 ##Templates##
 - Setup (boolean - processing & complete)
-    -- Builds tables
-    -- Adds primary user
+    
+-- Builds tables
+    
+-- Adds primary user
+
 - Start page (customer lookup)
-    -- Recently completed tasks
-    -- Customer search
-    -- Quick access to route info
-    -- Quick request service from search results
+    
+-- Recently completed tasks
+    
+-- Customer search
+
+-- Quick access to route info
+
+-- Quick request service from search results
 - User Management
     -- Add/remove users
     -- Change passwords
